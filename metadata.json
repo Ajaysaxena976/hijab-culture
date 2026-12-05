@@ -1,0 +1,6 @@
+{
+  "name": "Maison Verrel — The Burkha Rail",
+  "description": "Luxury modest couture storefront showcasing handcrafted Medina silk, pleated crepe, and satin burkhas on an interactive curved gold rail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
