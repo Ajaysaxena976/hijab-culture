@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+
 :root {
   --bg: #FAF7F2;
   --util: #EFEBE4;
@@ -223,8 +224,8 @@ body.drawer-open .site-header {
 }
 
 .wordmark-logo {
-  height: calc(38 * var(--u));
-  width: auto;
+  /* height: calc(38 * var(--u));
+  width: auto; */
   object-fit: contain;
   display: block;
   flex-shrink: 0;

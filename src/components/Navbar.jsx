@@ -116,7 +116,7 @@ export default function Navbar() {
           <img
             src={logoImg}
             alt="Hijab Culture logo"
-            className="wordmark-logo"
+            className="wordmark-logo h-8 w-11 md:h-16 md:w-22"
           />
           <span>{SITE_CONTENT.brandName}</span>
         </button>
